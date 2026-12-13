@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quelle Pierre qui roule es-tu ?</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#000000">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bungee&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="theme-dark">
+
+  <!-- Écran 1 : accueil -->
+  <main id="screen-home" class="screen active">
+    <h1 class="glitter-title">Ahhhhhhhhhh</h1>
+    <button class="btn btn-yellow" data-goto="intro">clique, t’inquiète</button>
+  </main>
+
+  <!-- Écran 2 : présentation -->
+  <main id="screen-intro" class="screen">
+    <h1 class="title-pink">Quelle Pierre qui roule es-tu&nbsp;?</h1>
+    <p class="intro-text">
+      Ce test est approuvé par les astres, les sociologues sont partis·es en courant.
+      Faites-le pour découvrir pas grand chose d’intéressant sur vous-même, mais beaucoup de choses
+      passionnantes sur Pierre David. Si tu es Pierre David, tu t’apprêtes à découvrir laquelle de tes
+      facettes que tu dévoiles au travail est la plus en adéquation avec qui tu es vraiment. Si le
+      résultat te satisfait, tu peux le partager avec tes collègues. Si il est décevant, partages le
+      quand même parce que c’est ton secret santa qui l’a fait, et elle pourra tout voir dans tous les
+      cas. Amuse(nous)-toi bien&nbsp;!
+    </p>
+    <button class="btn btn-pink" id="btn-start">foutu pour foutu, c’est parti</button>
+  </main>
+
+  <!-- Écran 3 : questions -->
+  <main id="screen-quiz" class="screen">
+    <p class="progress" id="progress"></p>
+    <h2 class="question" id="question"></h2>
+    <form id="answers" class="answers"></form>
+    <button class="btn btn-pink" id="btn-next" disabled>Suivant</button>
+  </main>
+
+  <!-- Écran 4 : résultat -->
+  <main id="screen-result" class="screen">
+    <h1 class="title-pink" id="result-title"></h1>
+    <img id="result-img" class="result-img" alt="">
+    <p class="result-text" id="result-text"></p>
+    <button class="btn btn-share" id="btn-share">partager mon résultat</button>
+    <button class="btn btn-pink" id="btn-restart">je refais, je refais</button>
+    <p class="toast" id="toast" role="status" aria-live="polite"></p>
+  </main>
+
+  <!-- Écran : jeu terminé (après la date d'expiration) -->
+  <main id="screen-expired" class="screen">
+    <h1 class="title-pink">Fini, la Pierre a fini de rouler.</h1>
+    <p class="intro-text">Le test n’est plus disponible. Merci d’avoir roulé avec nous&nbsp;!</p>
+  </main>
+
+  <script src="questions.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
