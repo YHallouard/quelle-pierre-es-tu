@@ -68,7 +68,6 @@ const QUESTIONS = [
     answers: [
       { label: "Scuuuuuba", letter: "A" },
       { label: "-1000, pas dans mon assiette, mal au bidou", letter: "B" },
-      { label: "ah galère en ce moment", letter: "B" },
       { label: "Je sais ce que veut dire “Satyriasis”, +100 d’aura", letter: "C" },
       { label: "Je sais pas, faut que je consulte les astres", letter: "D" },
       { label: "M’en fou, rembourse ta cagnotte !", letter: "E" },
