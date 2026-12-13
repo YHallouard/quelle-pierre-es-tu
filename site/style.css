@@ -166,11 +166,6 @@ h1, h2 { margin: 0; }
   color: #fff;
   border-color: var(--pink);
 }
-.btn-share {
-  background: #fff;
-  color: var(--pink);
-  border-color: var(--pink);
-}
 .btn:disabled { opacity: 0.35; cursor: not-allowed; }
 
 /* ---------- Résultat ---------- */
@@ -185,4 +180,3 @@ h1, h2 { margin: 0; }
   .glitter-title, .btn-yellow { animation: none; }
 }
 
-.toast { min-height: 1.4em; margin: 0; font-size: 0.95rem; color: #555; }

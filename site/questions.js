@@ -77,7 +77,7 @@ const QUESTIONS = [
   {
     text: "En terrasse avec tes collègues, tu :",
     answers: [
-      { label: "propose une partie de chaises musicales, banger !", letter: "A" },
+      { label: "proposes une partie de chaises musicales, banger !", letter: "A" },
       { label: "peux pas, j’ai mal au bidou", letter: "B" },
       { label: "si Shana vient, je veux être en face d’elle pour la charmer avec mon rire", letter: "C" },
       { label: "fais le thème astral de tes collègues", letter: "D" },
@@ -90,8 +90,8 @@ const QUESTIONS = [
       { label: "Pierre David, aucune justification nécessaire", letter: "A" },
       { label: "Tu décides d’y aller solo, faut pas déconner", letter: "B" },
       { label: "Sacha, il te roulera le pète parfait pour oublier ton sort", letter: "C" },
-      { label: "Danny, pas sûr que tu tiennes plus d’une demie journée, mais ça sera drôle", letter: "D" },
-      { label: "Khalil, parce qu’il a fait un peu de camping cette année il paraît", letter: "E" },
+      { label: "Danny, pas sûr que tu tiennes plus d’une demi-journée, mais ça sera drôle", letter: "D" },
+      { label: "Khalil, parce qu’il a fait un peu de camping cette année, il paraît", letter: "E" },
     ],
   },
 ];

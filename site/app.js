@@ -90,31 +90,6 @@
 
   $("btn-restart").addEventListener("click", restart);
 
-  // Partage : feuille de partage native du téléphone, sinon copie dans le presse-papiers
-  function toast(msg) {
-    const t = $("toast");
-    t.textContent = msg;
-    clearTimeout(toast.timer);
-    toast.timer = setTimeout(() => (t.textContent = ""), 3000);
-  }
-
-  $("btn-share").addEventListener("click", async () => {
-    const title = $("result-title").textContent;
-    const text = `Je suis : ${title} (${$("result-text").textContent}). Et toi, quelle Pierre qui roule es-tu ?`;
-    const url = location.href.split("#")[0];
-    try {
-      if (navigator.share) {
-        await navigator.share({ title: "Quelle Pierre qui roule es-tu ?", text, url });
-      } else {
-        await navigator.clipboard.writeText(`${text} ${url}`);
-        toast("Copié, colle-le où tu veux !");
-      }
-    } catch (e) {
-      if (e && e.name === "AbortError") return; // l'utilisateur a fermé la feuille de partage
-      toast("Impossible de partager, copie le lien du navigateur.");
-    }
-  });
-
   // Jeu expiré ?
   if (EXPIRES_AT && Date.now() > new Date(EXPIRES_AT).getTime()) {
     show("expired");
